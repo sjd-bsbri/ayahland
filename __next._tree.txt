@@ -1,0 +1,5 @@
+:HL["/ayahland/_next/static/chunks/0lldmuxt6xxj4.css","style"]
+:HL["/ayahland/_next/static/media/Vazirmatn_Bold-s.p.00y73n5tafpqq.ttf","font",{"crossOrigin":"","type":"font/ttf"}]
+:HL["/ayahland/_next/static/media/Vazirmatn_Regular-s.p.343pjnmabkma_.ttf","font",{"crossOrigin":"","type":"font/ttf"}]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"XP679I0SdnlOtV07m9DSC","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
