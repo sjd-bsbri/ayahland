@@ -23,6 +23,15 @@ export const metadata: Metadata = {
   title: 'آیه‌لند | تفسیر ساده، خودمونی و امروزی ۱۱۴ آیه قرآن',
   description:
     'عمیق‌ترین مفاهیم قرآن کریم با لحن نسل زد، مقایسه تفسیر نمونه، نور و المیزان، واژه‌شناسی لمسی، ۱۲ چالش تدبر، کوئیز آرکید و استوری‌ساز گرافیکی.',
+  icons: {
+    icon: '/ayahland/images/app_icon.png',
+    apple: '/ayahland/images/app_icon.png',
+  },
+  appleWebApp: {
+    capable: true,
+    title: 'آیه‌لند',
+    statusBarStyle: 'black-translucent',
+  },
 };
 
 export default function RootLayout({
